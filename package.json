@@ -25,6 +25,7 @@
     "wiki:dev": "cd .local-wiki && npm run docs:dev",
     "docs:dev": "pnpm --filter @snapotter/docs docs:dev",
     "build": "turbo build",
+    "build:ch": "turbo build --filter=@snapotter/web",
     "lint": "turbo lint",
     "lint:fix": "biome check --write .",
     "clean": "turbo clean",

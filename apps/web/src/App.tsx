@@ -218,7 +218,7 @@ export function App() {
       <I18nProvider>
         <ConnectionMonitor />
         <Toaster position="bottom-right" />
-        <BrowserRouter>
+        <BrowserRouter basename="/image">
           <KeyboardShortcutProvider>
             <AuthGuard>
               <Suspense fallback={<PageLoader />}>
